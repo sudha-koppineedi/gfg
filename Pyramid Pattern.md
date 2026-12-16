@@ -11,9 +11,41 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n^2)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-16 14:22:46
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    public void printPyramid(int n) {
+        for(int i = 0; i < n; i++) {
+
+            // Left spaces
+            for(int j = 0; j < n-i-1; j++) {
+                System.out.print(" ");
+            }
+
+            // Stars
+            for(int j = 0; j < 2*i+1; j++) {
+                System.out.print("*");
+            }
+
+            // Right spaces
+            for(int j = 0; j < n-i-1; j++) {
+                System.out.print(" ");
+            }
+
+            System.out.println();
+        }
+    }
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-12-14 18:37:54
 - **Status:** Correct
@@ -46,4 +78,4 @@ class Solution {
 }
 ```
 
-*Generated on: 14/12/2026, 18:38:47*
+*Generated on: 16/12/2026, 14:23:50*
